@@ -1,0 +1,37 @@
+body{
+    background-color: lightblue;
+    font-family: Arial;
+    text-align: center;
+}
+
+.login-box{
+    background-color: white;
+    width: 300px;
+    margin: auto;
+    padding: 20px;
+    border: 1px solid black;
+}
+
+input{
+    width: 200px;
+    height: 25px;
+}
+
+button{
+    width: 100px;
+    height: 35px;
+    background-color: green;
+    color: white;
+    border: none;
+}
+
+button:hover{
+    background-color: darkgreen;
+}
+.book{
+    background-color: white;
+    width: 300px;
+    margin: 20px auto;
+    padding: 15px;
+    border: 1px solid black;
+}
